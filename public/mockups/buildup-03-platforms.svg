@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1080" width="1080" height="1080">
+  <defs>
+    <linearGradient id="bg3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F5FAFF"/>
+      <stop offset="100%" stop-color="#E2F1FF"/>
+    </linearGradient>
+    <filter id="sh3" x="-15%" y="-15%" width="130%" height="135%">
+      <feDropShadow dx="0" dy="20" stdDeviation="22" flood-color="#123461" flood-opacity="0.12"/>
+    </filter>
+  </defs>
+
+  <rect width="1080" height="1080" fill="url(#bg3)"/>
+
+  <text x="540" y="96" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="14" font-weight="700" letter-spacing="2.2" fill="#2563B0">BLUEBLOOM · SHORT-FORM PLATFORMS</text>
+  <text x="540" y="154" text-anchor="middle" font-family="Playfair Display, Georgia, serif" font-size="46" font-weight="800" fill="#123461">Vertical 9:16 Ready Everywhere</text>
+  <text x="540" y="196" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="18.5" fill="#405975">Built for modern vertical storytelling channels &amp; faceless entertainment pages.</text>
+
+  <!-- 3 Balanced Vertical Phone Frames -->
+  <g transform="translate(82, 250)" filter="url(#sh3)">
+    <!-- TikTok -->
+    <g transform="translate(0, 44)">
+      <rect width="286" height="580" rx="40" fill="#FFFFFF" stroke="#D4E6FA" stroke-width="1.5"/>
+      <rect x="20" y="20" width="246" height="378" rx="26" fill="#EBF6FF"/>
+      <text x="143" y="112" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="12" font-weight="700" letter-spacing="1.6" fill="#1D4B82">9:16 VERTICAL</text>
+      <circle cx="143" cy="204" r="42" fill="#FFFFFF"/>
+      <polygon points="133,186 133,222 164,204" fill="#123461"/>
+      <rect x="52" y="290" width="182" height="12" rx="6" fill="#FFFFFF"/>
+      <rect x="82" y="314" width="122" height="10" rx="5" fill="#B8D9FA"/>
+      <text x="143" y="454" text-anchor="middle" font-family="Playfair Display, Georgia, serif" font-size="26" font-weight="700" fill="#123461">TikTok</text>
+      <text x="143" y="488" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="15" fill="#405975">Storytelling accounts</text>
+      <text x="143" y="512" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="15" fill="#405975">&amp; episode sequences</text>
+    </g>
+
+    <!-- Instagram Reels (Elevated Obsidian Centerpiece) -->
+    <g transform="translate(315, 0)">
+      <rect width="286" height="624" rx="42" fill="#123461"/>
+      <rect x="18" y="18" width="250" height="412" rx="28" fill="#F0F8FF"/>
+      <rect x="74" y="38" width="138" height="28" rx="14" fill="#FFFFFF"/>
+      <text x="143" y="57" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="11.5" font-weight="700" letter-spacing="1" fill="#123461">BLUEBLOOM 9:16</text>
+      <circle cx="143" cy="222" r="48" fill="#123461"/>
+      <polygon points="131,200 131,244 169,222" fill="#FFFFFF"/>
+      <rect x="50" y="314" width="186" height="12" rx="6" fill="#B8D9FA"/>
+      <rect x="80" y="338" width="126" height="10" rx="5" fill="#DCEEFF"/>
+      <text x="143" y="486" text-anchor="middle" font-family="Playfair Display, Georgia, serif" font-size="26" font-weight="700" fill="#FFFFFF">Instagram Reels</text>
+      <text x="143" y="520" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="15" fill="#CBD5E1">Faceless romance pages</text>
+      <text x="143" y="544" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="15" fill="#CBD5E1">&amp; Facebook Reels</text>
+    </g>
+
+    <!-- YouTube Shorts -->
+    <g transform="translate(630, 44)">
+      <rect width="286" height="580" rx="40" fill="#FFFFFF" stroke="#D4E6FA" stroke-width="1.5"/>
+      <rect x="20" y="20" width="246" height="378" rx="26" fill="#EBF6FF"/>
+      <text x="143" y="112" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="12" font-weight="700" letter-spacing="1.6" fill="#1D4B82">SHORT-FORM READY</text>
+      <circle cx="143" cy="204" r="42" fill="#FFFFFF"/>
+      <polygon points="133,186 133,222 164,204" fill="#2563B0"/>
+      <rect x="52" y="290" width="182" height="12" rx="6" fill="#FFFFFF"/>
+      <rect x="82" y="314" width="122" height="10" rx="5" fill="#B8D9FA"/>
+      <text x="143" y="454" text-anchor="middle" font-family="Playfair Display, Georgia, serif" font-size="26" font-weight="700" fill="#123461">YouTube Shorts</text>
+      <text x="143" y="488" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="15" fill="#405975">Drama communities &amp;</text>
+      <text x="143" y="512" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="15" fill="#405975">serialized channels</text>
+    </g>
+  </g>
+
+  <text x="540" y="1024" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="13.5" font-weight="500" fill="#667E99">Illustrative Bluebloom Platform Layout · Subject to usage rights &amp; platform policies</text>
+</svg>

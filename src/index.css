@@ -1,0 +1,82 @@
+@import "tailwindcss";
+
+@theme {
+  /* Boutique Editorial Blue System: Dreamy Powder Baby Blue + Deep Royal Sapphire + Pure White */
+  --color-canvas: #F2F8FF;
+  --color-canvas-wash: #EAF4FF;
+  --color-surface: #FFFFFF;
+  --color-surface-subtle: #F6FAFF;
+  --color-border-hairline: #D4E6FA;
+  --color-ink: #123461;
+  --color-ink-deep: #0F3057;
+  --color-ink-secondary: #405975;
+  --color-ink-muted: #667E99;
+
+  /* Signature Baby Blue & Royal Azure Accents */
+  --color-baby-blue: #DCEEFF;
+  --color-soft-blue: #B8D9FA;
+  --color-premium-blue: #2563B0;
+  --color-deep-blue: #123461;
+
+  --font-display: "Playfair Display", Georgia, Cambria, "Times New Roman", serif;
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, -apple-system, sans-serif;
+
+  --shadow-soft: 0 22px 52px -20px rgba(18, 52, 97, 0.14);
+  --shadow-card: 0 12px 32px -14px rgba(18, 52, 97, 0.09);
+  --shadow-cta: 0 14px 30px -10px rgba(15, 48, 87, 0.36);
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: var(--color-canvas);
+    color: var(--color-ink);
+    overflow-x: clip;
+  }
+
+  body {
+    overflow-x: clip;
+    margin: 0;
+    background-color: #f2f8ff;
+    color: #123461;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  button:not(:disabled),
+  a[href] {
+    cursor: pointer;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-premium-blue);
+    outline-offset: 2px;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

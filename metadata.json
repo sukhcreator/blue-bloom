@@ -1,0 +1,8 @@
+{
+  "name": "Cloudloom — The Life & Work OS Digital System",
+  "description": "A calm, hyperlinked digital planner, Notion workspace, and focus workbook suite designed to bring effortless clarity to every day. Instant digital download.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

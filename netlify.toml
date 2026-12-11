@@ -1,0 +1,15 @@
+[build]
+  command = "npm run build"
+  publish = "dist"
+  functions = "netlify/functions"
+
+[functions]
+  directory = "netlify/functions"
+  node_bundler = "esbuild"
+
+# SPA fallback so /admin and other client routes load cleanly on refresh
+# (Netlify Functions v2 config.path routes /api/* and /uploads/* automatically before this rule)
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200

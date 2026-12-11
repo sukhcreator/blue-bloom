@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1080" width="1080" height="1080">
+  <defs>
+    <linearGradient id="bg1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="55%" stop-color="#EEF6FF"/>
+      <stop offset="100%" stop-color="#DCEEFF"/>
+    </linearGradient>
+    <linearGradient id="darkCard" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0F3057"/>
+      <stop offset="100%" stop-color="#1C457A"/>
+    </linearGradient>
+    <filter id="sh1" x="-15%" y="-15%" width="130%" height="135%">
+      <feDropShadow dx="0" dy="26" stdDeviation="28" flood-color="#123461" flood-opacity="0.14"/>
+    </filter>
+    <filter id="sh1s" x="-15%" y="-15%" width="130%" height="135%">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#123461" flood-opacity="0.09"/>
+    </filter>
+  </defs>
+
+  <rect width="1080" height="1080" fill="url(#bg1)"/>
+  <circle cx="920" cy="180" r="240" fill="#DCEEFF" opacity="0.55"/>
+  <circle cx="140" cy="920" r="210" fill="#FFFFFF" opacity="0.7"/>
+
+  <!-- Top Header -->
+  <g transform="translate(76, 68)">
+    <rect width="40" height="40" rx="11" fill="#123461"/>
+    <circle cx="20" cy="13.5" r="4.8" fill="#8CC4FF"/>
+    <circle cx="20" cy="26.5" r="4.8" fill="#8CC4FF"/>
+    <circle cx="13.5" cy="20" r="4.8" fill="#FFFFFF"/>
+    <circle cx="26.5" cy="20" r="4.8" fill="#FFFFFF"/>
+    <circle cx="20" cy="20" r="2.8" fill="#123461"/>
+    <text x="54" y="27" font-family="Plus Jakarta Sans, -apple-system, sans-serif" font-size="20" font-weight="800" letter-spacing="2.8" fill="#123461">BLUEBLOOM</text>
+  </g>
+  <text x="1004" y="95" text-anchor="end" font-family="Plus Jakarta Sans, sans-serif" font-size="14" font-weight="600" letter-spacing="1.6" fill="#667E99">DIGITAL COLLECTION</text>
+
+  <!-- Main Centerpiece Showcase -->
+  <g transform="translate(76, 152)">
+    <!-- Left Editorial Spec Panel -->
+    <g filter="url(#sh1s)">
+      <rect width="490" height="726" rx="32" fill="#FFFFFF" stroke="#D4E6FA" stroke-width="1.5"/>
+      <rect x="40" y="42" width="184" height="34" rx="17" fill="#DCEEFF"/>
+      <text x="132" y="64" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="12.5" font-weight="700" letter-spacing="0.8" fill="#123461">ROMANCE SHORT DRAMA</text>
+
+      <text x="40" y="164" font-family="Playfair Display, Georgia, serif" font-size="82" font-weight="800" letter-spacing="-2" fill="#123461">1,500+</text>
+      <text x="40" y="216" font-family="Playfair Display, Georgia, serif" font-size="32" font-weight="700" fill="#123461">Short Drama Videos</text>
+      <text x="40" y="256" font-family="Playfair Display, Georgia, serif" font-size="32" font-weight="700" fill="#2563B0">Digital Bundle</text>
+
+      <line x1="40" y1="296" x2="450" y2="296" stroke="#D4E6FA" stroke-width="1.5"/>
+
+      <!-- Crisp 2x2 Spec Tiles -->
+      <g transform="translate(40, 326)">
+        <rect width="196" height="94" rx="18" fill="#F5FAFF" stroke="#D4E6FA" stroke-width="1.2"/>
+        <text x="20" y="36" font-family="Plus Jakarta Sans, sans-serif" font-size="12" font-weight="600" letter-spacing="0.8" fill="#667E99">MINI-SERIES</text>
+        <text x="20" y="70" font-family="Playfair Display, Georgia, serif" font-size="28" font-weight="700" fill="#123461">15+ Series</text>
+      </g>
+      <g transform="translate(254, 326)">
+        <rect width="196" height="94" rx="18" fill="#F5FAFF" stroke="#D4E6FA" stroke-width="1.2"/>
+        <text x="20" y="36" font-family="Plus Jakarta Sans, sans-serif" font-size="12" font-weight="600" letter-spacing="0.8" fill="#667E99">FORMAT</text>
+        <text x="20" y="70" font-family="Playfair Display, Georgia, serif" font-size="28" font-weight="700" fill="#123461">Vertical 9:16</text>
+      </g>
+
+      <g transform="translate(40, 440)">
+        <rect width="410" height="100" rx="20" fill="url(#darkCard)"/>
+        <text x="24" y="40" font-family="Plus Jakarta Sans, sans-serif" font-size="12" font-weight="700" letter-spacing="1.2" fill="#B8D9FA">COMMERCIAL LICENSE</text>
+        <text x="24" y="74" font-family="Playfair Display, Georgia, serif" font-size="24" font-weight="700" fill="#FFFFFF">PLR + MRR Rights Included</text>
+      </g>
+
+      <text x="40" y="592" font-family="Plus Jakarta Sans, sans-serif" font-size="14" font-weight="600" fill="#123461">TikTok · Instagram Reels · YouTube Shorts</text>
+      <text x="40" y="622" font-family="Plus Jakarta Sans, sans-serif" font-size="13.5" fill="#667E99">Instant Digital Access · No Physical Shipping</text>
+      <text x="40" y="676" font-family="Plus Jakarta Sans, sans-serif" font-size="12" fill="#8AA2BC">Subject to included license terms</text>
+    </g>
+
+    <!-- Right Layered 9:16 Phone Studio Mockup -->
+    <g transform="translate(534, 34)">
+      <!-- Back Accent Card -->
+      <g transform="translate(152, 82) rotate(6)" filter="url(#sh1s)">
+        <rect width="230" height="474" rx="34" fill="#FFFFFF" stroke="#B8D9FA" stroke-width="1.5"/>
+        <rect x="14" y="14" width="202" height="446" rx="24" fill="#EBF6FF"/>
+        <circle cx="115" cy="196" r="36" fill="#FFFFFF"/>
+        <polygon points="105,180 105,212 133,196" fill="#2563B0"/>
+        <rect x="44" y="274" width="142" height="11" rx="5.5" fill="#B8D9FA"/>
+        <rect x="66" y="298" width="98" height="9" rx="4.5" fill="#DCEEFF"/>
+        <text x="115" y="410" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="12" font-weight="700" letter-spacing="1" fill="#1D4B82">52–100 EPISODES</text>
+      </g>
+
+      <!-- Front Obsidian Vertical Phone Frame -->
+      <g transform="translate(0, 12)" filter="url(#sh1)">
+        <rect width="318" height="632" rx="48" fill="#123461"/>
+        <rect x="13" y="13" width="292" height="606" rx="38" fill="#FFFFFF"/>
+        <rect x="112" y="26" width="94" height="14" rx="7" fill="#D4E6FA"/>
+
+        <text x="159" y="84" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="11.5" font-weight="700" letter-spacing="1.8" fill="#2563B0">BLUEBLOOM STUDIO</text>
+        <text x="159" y="114" text-anchor="middle" font-family="Playfair Display, Georgia, serif" font-size="24" font-weight="700" fill="#123461">Vertical 9:16 Series</text>
+
+        <rect x="34" y="142" width="250" height="316" rx="26" fill="#EBF6FF" stroke="#DCEEFF" stroke-width="1.5"/>
+        <circle cx="159" cy="276" r="48" fill="#123461"/>
+        <polygon points="147,256 147,296 181,276" fill="#FFFFFF"/>
+        <rect x="64" y="366" width="190" height="12" rx="6" fill="#FFFFFF"/>
+        <rect x="92" y="390" width="134" height="10" rx="5" fill="#B8D9FA"/>
+
+        <text x="159" y="498" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="13.5" font-weight="700" fill="#123461">15+ Connected Mini-Series</text>
+        <rect x="46" y="522" width="226" height="52" rx="16" fill="#123461"/>
+        <text x="159" y="553" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF">Instant Digital Access</text>
+      </g>
+    </g>
+  </g>
+
+  <text x="540" y="1024" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="13.5" font-weight="500" fill="#667E99">Illustrative Bluebloom Branded Mockup · 1:1 Square Format</text>
+</svg>

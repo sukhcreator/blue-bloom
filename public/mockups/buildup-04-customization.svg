@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1080" width="1080" height="1080">
+  <defs>
+    <linearGradient id="bg4" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#E6F3FF"/>
+    </linearGradient>
+    <filter id="sh4" x="-15%" y="-15%" width="130%" height="135%">
+      <feDropShadow dx="0" dy="18" stdDeviation="20" flood-color="#123461" flood-opacity="0.09"/>
+    </filter>
+  </defs>
+
+  <rect width="1080" height="1080" fill="url(#bg4)"/>
+
+  <text x="80" y="96" font-family="Plus Jakarta Sans, sans-serif" font-size="14" font-weight="700" letter-spacing="2.2" fill="#2563B0">BLUEBLOOM · CREATOR CUSTOMIZATION</text>
+  <text x="80" y="156" font-family="Playfair Display, Georgia, serif" font-size="48" font-weight="800" fill="#123461">Make the Content Your Own</text>
+  <text x="80" y="198" font-family="Plus Jakarta Sans, sans-serif" font-size="19" fill="#405975">Build a recognizable brand identity where permitted by your included license.</text>
+
+  <!-- Main Card -->
+  <g transform="translate(80, 248)" filter="url(#sh4)">
+    <rect width="920" height="712" rx="32" fill="#FFFFFF" stroke="#D4E6FA" stroke-width="1.5"/>
+
+    <!-- Top Stylized Timeline Preview -->
+    <g transform="translate(44, 42)">
+      <rect width="832" height="236" rx="22" fill="#F5FAFF" stroke="#D4E6FA"/>
+      <rect x="28" y="28" width="196" height="36" rx="10" fill="#123461"/>
+      <text x="126" y="51" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="12.5" font-weight="700" fill="#FFFFFF">YOUR LOGO &amp; INTRO</text>
+      <rect x="242" y="28" width="234" height="36" rx="10" fill="#DCEEFF"/>
+      <text x="359" y="51" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="12.5" font-weight="700" fill="#123461">SUBTITLES &amp; HOOKS</text>
+      <rect x="494" y="28" width="310" height="36" rx="10" fill="#2563B0"/>
+      <text x="649" y="51" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="12.5" font-weight="700" fill="#FFFFFF">EDITS · TRANSITIONS · VOICEOVER</text>
+
+      <!-- Timeline bars -->
+      <rect x="28" y="92" width="776" height="34" rx="10" fill="#FFFFFF" stroke="#D4E6FA"/>
+      <rect x="40" y="100" width="340" height="18" rx="6" fill="#123461"/>
+      <rect x="394" y="100" width="398" height="18" rx="6" fill="#2563B0"/>
+
+      <rect x="28" y="138" width="776" height="34" rx="10" fill="#FFFFFF" stroke="#D4E6FA"/>
+      <rect x="40" y="146" width="520" height="18" rx="6" fill="#B8D9FA"/>
+      <rect x="574" y="146" width="218" height="18" rx="6" fill="#DCEEFF"/>
+
+      <rect x="28" y="184" width="776" height="28" rx="8" fill="#EBF6FF"/>
+      <text x="416" y="203" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="12.5" font-weight="600" fill="#1D4B82">Vertical 9:16 Creative Editing Timeline Illustration</text>
+    </g>
+
+    <!-- Bottom 6 Customization Items (2x3) -->
+    <g transform="translate(44, 316)">
+      <g transform="translate(0, 0)">
+        <rect width="402" height="96" rx="18" fill="#F5FAFF" stroke="#D4E6FA"/>
+        <circle cx="34" cy="48" r="14" fill="#123461"/>
+        <path d="M28 48L32.5 52.5L40.5 43.5" stroke="#FFFFFF" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+        <text x="64" y="44" font-family="Playfair Display, Georgia, serif" font-size="20" font-weight="700" fill="#123461">Branded Introductions</text>
+        <text x="64" y="68" font-family="Plus Jakarta Sans, sans-serif" font-size="14" fill="#667E99">Open every episode with your mark</text>
+      </g>
+
+      <g transform="translate(430, 0)">
+        <rect width="402" height="96" rx="18" fill="#F5FAFF" stroke="#D4E6FA"/>
+        <circle cx="34" cy="48" r="14" fill="#123461"/>
+        <path d="M28 48L32.5 52.5L40.5 43.5" stroke="#FFFFFF" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+        <text x="64" y="44" font-family="Playfair Display, Georgia, serif" font-size="20" font-weight="700" fill="#123461">Captions &amp; Overlays</text>
+        <text x="64" y="68" font-family="Plus Jakarta Sans, sans-serif" font-size="14" fill="#667E99">Add readable on-screen text hooks</text>
+      </g>
+
+      <g transform="translate(0, 118)">
+        <rect width="402" height="96" rx="18" fill="#F5FAFF" stroke="#D4E6FA"/>
+        <circle cx="34" cy="48" r="14" fill="#2563B0"/>
+        <path d="M28 48L32.5 52.5L40.5 43.5" stroke="#FFFFFF" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+        <text x="64" y="44" font-family="Playfair Display, Georgia, serif" font-size="20" font-weight="700" fill="#123461">Subtitles &amp; Story Hooks</text>
+        <text x="64" y="68" font-family="Plus Jakarta Sans, sans-serif" font-size="14" fill="#667E99">Keep viewers following each part</text>
+      </g>
+
+      <g transform="translate(430, 118)">
+        <rect width="402" height="96" rx="18" fill="#F5FAFF" stroke="#D4E6FA"/>
+        <circle cx="34" cy="48" r="14" fill="#2563B0"/>
+        <path d="M28 48L32.5 52.5L40.5 43.5" stroke="#FFFFFF" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+        <text x="64" y="44" font-family="Playfair Display, Georgia, serif" font-size="20" font-weight="700" fill="#123461">Logos &amp; Visual Identity</text>
+        <text x="64" y="68" font-family="Plus Jakarta Sans, sans-serif" font-size="14" fill="#667E99">Present a cohesive page aesthetic</text>
+      </g>
+
+      <g transform="translate(0, 236)">
+        <rect width="402" height="96" rx="18" fill="#F5FAFF" stroke="#D4E6FA"/>
+        <circle cx="34" cy="48" r="14" fill="#123461"/>
+        <path d="M28 48L32.5 52.5L40.5 43.5" stroke="#FFFFFF" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+        <text x="64" y="44" font-family="Playfair Display, Georgia, serif" font-size="20" font-weight="700" fill="#123461">Creative Editing</text>
+        <text x="64" y="68" font-family="Plus Jakarta Sans, sans-serif" font-size="14" fill="#667E99">Custom cuts, pacing &amp; transitions</text>
+      </g>
+
+      <g transform="translate(430, 236)">
+        <rect width="402" height="96" rx="18" fill="#F5FAFF" stroke="#D4E6FA"/>
+        <circle cx="34" cy="48" r="14" fill="#123461"/>
+        <path d="M28 48L32.5 52.5L40.5 43.5" stroke="#FFFFFF" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+        <text x="64" y="44" font-family="Playfair Display, Georgia, serif" font-size="20" font-weight="700" fill="#123461">Voiceovers &amp; Commentary</text>
+        <text x="64" y="68" font-family="Plus Jakarta Sans, sans-serif" font-size="14" fill="#667E99">Add original narration where allowed</text>
+      </g>
+    </g>
+  </g>
+
+  <text x="540" y="1024" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="13.5" font-weight="500" fill="#667E99">Illustrative Bluebloom Customization Graphic · Always review included license terms</text>
+</svg>
